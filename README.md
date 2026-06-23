@@ -164,7 +164,7 @@ services:
     image: 'mysql:latest'
     environment:
       MYSQL_DATABASE: mydatabase
-      MYSQL_ROOT_PASSWORD: verysecret
+      MYSQL_ROOT_PASSWORD: <your-root-password>
     ports:
       - '3306'
 ```
